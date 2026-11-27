@@ -1,0 +1,23 @@
+{
+  "name": "telegram",
+  "version": "1.0.0",
+  "title": "مكتبة telegram للغة APL",
+  "description": "كلمات عربية للغة APL تلف telegram, telegram.error, telegram.ext, telegram.helpers, telegram.request, telegram.warnings.",
+  "entry": "telegram_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "telegram",
+    "telegram.error",
+    "telegram.ext",
+    "telegram.helpers",
+    "telegram.request",
+    "telegram.warnings"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "telegram"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-telegram"
+}
