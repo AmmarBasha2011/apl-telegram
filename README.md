@@ -1,6 +1,6 @@
 # مكتبة telegram للغة APL
 
-كلمات عربية للغة APL تلف telegram, telegram.error, telegram.ext, telegram.helpers, telegram.request, telegram.warnings.
+كلمات عربية للغة APL تلف telegram.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها telegram، telegram.error، telegram.ext، telegram.helpers، telegram.request، telegram.warnings، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها telegram، فلازم تكون متسطبة:
 
 ```
-pip install telegram telegram.error telegram.ext telegram.helpers telegram.request telegram.warnings
+pip install python-telegram-bot
 ```
 
 ## الكلمات اللي بتضيفها
@@ -3605,4 +3605,4 @@ pip install telegram telegram.error telegram.ext telegram.helpers telegram.reque
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي telegram، telegram.error، telegram.ext، telegram.helpers، telegram.request، telegram.warnings، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي telegram، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
